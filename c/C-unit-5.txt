@@ -1,0 +1,323 @@
+{
+  "chunk_id": "UNIT5_C_001",
+  "course_code": "22IST13",
+  "course_name": "PROBLEM SOLVING AND PROGRAMMING",
+  "topic": "Introduction to Functions",
+  "subtopic": "Definition, Need, Advantages, Types and Modular Programming Using Functions",
+  "unit_no": 5,
+  "concept_type": "explanation_with_programs",
+  "difficulty_level": "basic",
+  "keywords": [
+    "functions",
+    "introduction to functions",
+    "modular programming",
+    "user defined functions",
+    "library functions",
+    "function declaration",
+    "function definition",
+    "function call",
+    "code reusability",
+    "C programming"
+  ],
+  "content": "A function is a self-contained block of statements that performs a specific task. Functions are used in C programming to divide a large program into smaller and manageable modules. Each function performs a particular operation and can be called whenever required.\n\nFunctions improve program structure, readability, reusability, testing, debugging, and maintenance. Instead of writing the same code repeatedly, a function can be written once and used multiple times.\n\nNeed for Functions:\n1. To divide a large program into smaller modules.\n2. To avoid repeated code.\n3. To improve readability.\n4. To make testing and debugging easier.\n5. To support modular programming.\n6. To improve code reusability.\n\nTypes of Functions in C:\n1. Library Functions\n2. User-Defined Functions\n\n1. Library Functions:\nLibrary functions are predefined functions available in C standard libraries.\n\nExamples:\nprintf()\nscanf()\nstrlen()\nsqrt()\n\nThese functions are declared in header files such as stdio.h, string.h, and math.h.\n\n2. User-Defined Functions:\nUser-defined functions are created by programmers to perform specific tasks.\n\nExample:\nint add(int a, int b) {\n    return a + b;\n}\n\nBasic Parts of a Function:\n1. Function Declaration or Prototype\n2. Function Definition\n3. Function Call\n4. Return Statement\n\nGeneral Syntax:\nreturn_type function_name(parameter_list) {\n    statements;\n    return value;\n}\n\nExample Program Using Function:\n#include <stdio.h>\n\nint add(int a, int b) {\n    return a + b;\n}\n\nint main() {\n    int result;\n\n    result = add(10, 20);\n\n    printf(\"Sum = %d\", result);\n\n    return 0;\n}\n\nOutput:\nSum = 30\n\nLine-by-line explanation: int add(int a, int b) defines a user-defined function that accepts two integer parameters. return a + b sends the sum back to the calling function. In main(), add(10, 20) calls the function. The returned value is stored in result and displayed using printf().\n\nAdvantages of Functions:\n- Supports modular programming.\n- Reduces code duplication.\n- Improves readability.\n- Makes debugging easier.\n- Improves code reuse.\n- Simplifies program maintenance.\n\nDisadvantages of Functions:\n- Function calls may add small execution overhead.\n- Too many small functions may make program flow difficult to trace.\n- Incorrect parameter passing may cause logical errors.\n\nImportant points: Function execution starts only when the function is called. main() itself is a function. A function may or may not return a value. A function may or may not accept parameters.\n\nCommon mistakes: Students often define a function but forget to call it. Another common mistake is mismatching function return type and returned value.\n\nApplications:\n- Mathematical calculations.\n- Menu-driven programs.\n- Reusable logic modules.\n- Large software development.\n- Library creation.\n- Scientific computing.\n\nPossible 2-mark questions: What is a function? Define library function. What is a user-defined function?\n\nPossible 8-mark questions: Explain the need and advantages of functions in C. Write a C program using a user-defined function.\n\nPossible 16-mark questions: Explain functions in C language with definition, types, need, syntax, example program, advantages, disadvantages, and applications."
+}
+{
+  "chunk_id": "UNIT5_C_002",
+  "course_code": "22IST13",
+  "course_name": "PROBLEM SOLVING AND PROGRAMMING",
+  "topic": "Function Declaration",
+  "subtopic": "Syntax, Purpose, Components and Function Declaration Rules",
+  "unit_no": 5,
+  "concept_type": "explanation_with_programs",
+  "difficulty_level": "basic",
+  "keywords": [
+    "function declaration",
+    "function syntax",
+    "function header",
+    "user defined functions",
+    "function rules",
+    "return type",
+    "parameter list",
+    "modular programming",
+    "C programming",
+    "function usage"
+  ],
+  "content": "Function declaration is the process of informing the compiler about the function name, return type, and parameters before the function is used in the program. It specifies the structure of the function without providing the actual implementation.\n\nA function declaration helps the compiler verify function calls and parameter usage. It ensures that the function is called correctly.\n\nFunction declaration is also called function header.\n\nSyntax of Function Declaration:\nreturn_type function_name(parameter_list);\n\nExample:\nint add(int a, int b);\n\nHere:\n- int is the return type.\n- add is the function name.\n- int a and int b are parameters.\n\nThe semicolon at the end is mandatory because this is only a declaration.\n\nPurpose of Function Declaration:\n1. Informs compiler about the function.\n2. Ensures correct parameter usage.\n3. Supports modular programming.\n4. Allows functions to be called before definition.\n5. Reduces compilation errors.\n\nComponents of Function Declaration:\n1. Return Type\n2. Function Name\n3. Parameter List\n\n1. Return Type:\nSpecifies the type of value returned by the function.\n\nExamples:\nint\nfloat\nchar\nvoid\n\nExample:\nint add(int a, int b);\n\n2. Function Name:\nThe name used to identify the function.\n\nRules:\n- Must follow identifier rules.\n- Cannot use keywords.\n- Should describe the task performed.\n\nExample:\ncalculateSum\nfindMaximum\n\n3. Parameter List:\nParameters specify the input values accepted by the function.\n\nExample:\nint add(int a, int b);\n\nHere:\n- a and b are parameters.\n\nFunction Declaration Without Parameters:\nExample:\nvoid display();\n\nFunction Declaration With Return Value:\nExample:\nint square(int n);\n\nExample Program Using Function Declaration:\n#include <stdio.h>\n\nint add(int a, int b);\n\nint main() {\n    int result;\n\n    result = add(10, 20);\n\n    printf(\"Sum = %d\", result);\n\n    return 0;\n}\n\nint add(int a, int b) {\n    return a + b;\n}\n\nOutput:\nSum = 30\n\nLine-by-line explanation: int add(int a, int b); is the function declaration. It informs the compiler about the add function before main(). In main(), add(10, 20) calls the function. The function definition later provides the actual implementation.\n\nNeed for Function Declaration:\nWithout declaration, the compiler may not recognize the function before usage.\n\nExample:\nmain() calls a function defined later in the program.\n\nAdvantages of Function Declaration:\n- Improves readability.\n- Detects parameter mismatches.\n- Supports modular design.\n- Enables separate function implementation.\n\nDisadvantages:\n- Incorrect declarations cause compilation errors.\n- Repeated declarations increase code complexity.\n\nImportant points: Function declaration ends with semicolon. Declaration specifies only function structure, not implementation. Function declaration should match the function definition.\n\nCommon mistakes: Students often forget semicolons after declarations. Another common mistake is mismatching return types between declaration and definition.\n\nDifference Between Declaration and Definition:\nDeclaration:\n- Specifies function structure.\n- No function body.\n\nDefinition:\n- Contains actual implementation.\n- Includes function body.\n\nApplications:\n- Modular programming.\n- Large software systems.\n- Library development.\n- Multi-file programming.\n- Scientific applications.\n\nReal-World Usage:\n- Banking software.\n- Operating systems.\n- Enterprise applications.\n- Compiler development.\n\nPossible 2-mark questions: What is function declaration? Why is function declaration needed?\n\nPossible 8-mark questions: Explain function declaration with syntax and examples. Differentiate declaration and definition.\n\nPossible 16-mark questions: Explain function declaration in C language with syntax, components, rules, examples, advantages, disadvantages, and applications."
+}
+{
+  "chunk_id": "UNIT5_C_003",
+  "course_code": "22IST13",
+  "course_name": "PROBLEM SOLVING AND PROGRAMMING",
+  "topic": "Function Prototype",
+  "subtopic": "Prototype Syntax, Purpose, Compiler Checking and Parameter Matching",
+  "unit_no": 5,
+  "concept_type": "explanation_with_programs",
+  "difficulty_level": "basic",
+  "keywords": [
+    "function prototype",
+    "prototype declaration",
+    "compiler checking",
+    "parameter matching",
+    "function parameters",
+    "function syntax",
+    "return type",
+    "user defined functions",
+    "C programming",
+    "modular programming"
+  ],
+  "content": "A function prototype is a declaration statement that specifies the function name, return type, and parameter list before the function is called in a program. It tells the compiler how the function should be used.\n\nFunction prototypes are important because they enable type checking between function calls and function definitions. They help the compiler verify whether the correct number and type of arguments are passed.\n\nA function prototype is usually written before the main() function.\n\nSyntax of Function Prototype:\nreturn_type function_name(data_type1, data_type2, ...);\n\nExample:\nint add(int, int);\n\nHere:\n- int is the return type.\n- add is the function name.\n- int, int specify parameter data types.\n\nAnother Example:\nfloat average(int, int, int);\n\nPurpose of Function Prototype:\n1. Informs compiler about the function.\n2. Ensures proper argument passing.\n3. Detects type mismatches.\n4. Supports modular programming.\n5. Allows function calls before definitions.\n\nCharacteristics of Function Prototype:\n- Ends with semicolon.\n- Contains no function body.\n- Specifies parameter types.\n- Can omit parameter names.\n\nExample:\nint add(int, int);\n\nParameter names are optional in prototypes.\n\nExample with Parameter Names:\nint add(int a, int b);\n\nBoth declarations are valid.\n\nFunction Prototype Example Program:\n#include <stdio.h>\n\nint add(int, int);\n\nint main() {\n    int result;\n\n    result = add(10, 20);\n\n    printf(\"Sum = %d\", result);\n\n    return 0;\n}\n\nint add(int a, int b) {\n    return a + b;\n}\n\nOutput:\nSum = 30\n\nLine-by-line explanation: int add(int, int); is the function prototype. It informs the compiler that add accepts two integers and returns an integer. In main(), add(10, 20) calls the function. The function definition later provides the actual implementation.\n\nCompiler Checking:\nFunction prototypes allow the compiler to verify:\n- Number of arguments.\n- Data types of arguments.\n- Return type correctness.\n\nExample of Incorrect Function Call:\nadd(10.5, 20);\n\nIf prototype expects integers, the compiler may produce warnings.\n\nFunction Prototype with No Parameters:\nExample:\nvoid display(void);\n\nThis indicates the function accepts no parameters.\n\nDifference Between Function Prototype and Function Definition:\nFunction Prototype:\n- Specifies function structure.\n- No implementation.\n- Ends with semicolon.\n\nFunction Definition:\n- Contains actual code.\n- Includes function body.\n- No semicolon after function body.\n\nAdvantages of Function Prototype:\n- Detects errors early.\n- Improves readability.\n- Supports modular programming.\n- Prevents incorrect function calls.\n\nDisadvantages:\n- Incorrect prototypes create compilation issues.\n- Large programs may require many prototypes.\n\nImportant points: Function prototypes are declarations. Parameter types are mandatory in prototypes. Prototypes should match function definitions exactly.\n\nCommon mistakes: Students often mismatch parameter types between prototype and definition. Another common mistake is forgetting semicolons after prototypes.\n\nApplications:\n- Modular programming.\n- Library development.\n- Large software projects.\n- Multi-file programs.\n- System software.\n\nReal-World Usage:\n- Operating systems.\n- Banking software.\n- Compiler development.\n- Embedded systems.\n\nPossible 2-mark questions: What is a function prototype? Why are function prototypes needed?\n\nPossible 8-mark questions: Explain function prototypes with examples. Differentiate prototype and function definition.\n\nPossible 16-mark questions: Explain function prototypes in C language with syntax, purpose, compiler checking, examples, advantages, disadvantages, and applications."
+}
+{
+  "chunk_id": "UNIT5_C_004",
+  "course_code": "22IST13",
+  "course_name": "PROBLEM SOLVING AND PROGRAMMING",
+  "topic": "Function Definition",
+  "subtopic": "Syntax, Components, Function Body, Execution and Implementation",
+  "unit_no": 5,
+  "concept_type": "explanation_with_programs",
+  "difficulty_level": "basic",
+  "keywords": [
+    "function definition",
+    "function body",
+    "user defined function",
+    "function implementation",
+    "return statement",
+    "function execution",
+    "modular programming",
+    "C programming",
+    "function syntax",
+    "parameters"
+  ],
+  "content": "A function definition is the actual implementation of a function in C programming. It contains the function body, which consists of statements that perform a specific task. While a function declaration informs the compiler about the function structure, the function definition provides the actual logic.\n\nA function definition specifies:\n1. Return type\n2. Function name\n3. Parameter list\n4. Function body\n\nSyntax of Function Definition:\nreturn_type function_name(parameter_list) {\n    statements;\n    return value;\n}\n\nExample:\nint add(int a, int b) {\n    return a + b;\n}\n\nComponents of Function Definition:\n1. Return Type\n2. Function Name\n3. Parameter List\n4. Function Body\n5. Return Statement\n\n1. Return Type:\nSpecifies the type of value returned by the function.\n\nExamples:\nint\nfloat\nchar\nvoid\n\nExample:\nint multiply(int a, int b)\n\n2. Function Name:\nThe identifier used to call the function.\n\nExample:\nadd\ncalculateAverage\nfindMaximum\n\n3. Parameter List:\nParameters receive values from the function call.\n\nExample:\nint add(int a, int b)\n\nHere:\n- a and b are formal parameters.\n\n4. Function Body:\nThe block containing executable statements.\n\nExample:\n{\n    return a + b;\n}\n\n5. Return Statement:\nThe return statement sends a value back to the calling function.\n\nSyntax:\nreturn expression;\n\nExample:\nreturn a + b;\n\nExample Program Using Function Definition:\n#include <stdio.h>\n\nint add(int a, int b) {\n    int sum;\n\n    sum = a + b;\n\n    return sum;\n}\n\nint main() {\n    int result;\n\n    result = add(10, 20);\n\n    printf(\"Sum = %d\", result);\n\n    return 0;\n}\n\nOutput:\nSum = 30\n\nLine-by-line explanation: int add(int a, int b) defines a function named add. int sum declares a local variable. sum = a + b calculates the sum. return sum sends the result back to main(). In main(), add(10, 20) calls the function and stores the returned value in result.\n\nFunction Definition Without Return Value:\nFunctions can also return no value using void.\n\nExample:\nvoid display() {\n    printf(\"Hello\");\n}\n\nFunction Definition Without Parameters:\nExample:\nvoid message(void) {\n    printf(\"Welcome\");\n}\n\nExecution Flow of Function:\n1. Function is called.\n2. Control transfers to function definition.\n3. Function body executes.\n4. return statement sends control back.\n\nAdvantages of Function Definition:\n- Supports modular programming.\n- Simplifies debugging.\n- Improves code reuse.\n- Enhances readability.\n\nDisadvantages:\n- Excessive function calls may increase execution overhead.\n- Incorrect function design creates logical errors.\n\nImportant points: A function definition contains executable code. Function body is enclosed within braces. Return type and returned value must match.\n\nCommon mistakes: Students often forget return statements in non-void functions. Another common mistake is mismatching parameter types.\n\nDifference Between Declaration and Definition:\nDeclaration:\n- Only specifies function structure.\n- No executable code.\n\nDefinition:\n- Contains actual implementation.\n- Includes executable statements.\n\nApplications:\n- Mathematical computations.\n- Banking systems.\n- Scientific software.\n- Library creation.\n- Data processing.\n\nReal-World Usage:\n- Enterprise applications.\n- Operating systems.\n- Game development.\n- Embedded systems.\n\nPossible 2-mark questions: What is a function definition? What is the role of return statement?\n\nPossible 8-mark questions: Explain function definition with syntax and examples. Differentiate declaration and definition.\n\nPossible 16-mark questions: Explain function definition in C language with syntax, components, execution flow, examples, advantages, disadvantages, and applications."
+}
+{
+  "chunk_id": "UNIT5_C_005",
+  "course_code": "22IST13",
+  "course_name": "PROBLEM SOLVING AND PROGRAMMING",
+  "topic": "Function Call",
+  "subtopic": "Calling Functions, Control Transfer, Argument Passing and Execution Flow",
+  "unit_no": 5,
+  "concept_type": "explanation_with_programs",
+  "difficulty_level": "basic",
+  "keywords": [
+    "function call",
+    "calling functions",
+    "argument passing",
+    "control transfer",
+    "actual parameters",
+    "function execution",
+    "return value",
+    "modular programming",
+    "C programming",
+    "function usage"
+  ],
+  "content": "A function call is the process of transferring program control to a function for execution. When a function is called, the statements inside the function body are executed, and control returns to the calling function after execution completes.\n\nFunction calls are essential for modular programming because they allow reusable code blocks to perform specific tasks whenever required.\n\nSyntax of Function Call:\nfunction_name(arguments);\n\nExample:\nadd(10, 20);\n\nHere:\n- add is the function name.\n- 10 and 20 are arguments.\n\nArguments are values passed to the function during the function call.\n\nTypes of Parameters in Function Call:\n1. Actual Parameters or Arguments\n2. Formal Parameters\n\n1. Actual Parameters:\nValues passed during function call.\n\nExample:\nadd(10, 20);\n\n10 and 20 are actual parameters.\n\n2. Formal Parameters:\nVariables declared in function definition that receive values.\n\nExample:\nint add(int a, int b)\n\nHere:\n- a and b are formal parameters.\n\nWorking of Function Call:\n1. Function call statement executes.\n2. Control transfers to called function.\n3. Actual arguments are copied into formal parameters.\n4. Function body executes.\n5. return statement sends control back.\n\nExample Program:\n#include <stdio.h>\n\nint add(int a, int b) {\n    return a + b;\n}\n\nint main() {\n    int result;\n\n    result = add(10, 20);\n\n    printf(\"Sum = %d\", result);\n\n    return 0;\n}\n\nOutput:\nSum = 30\n\nLine-by-line explanation: add(10, 20) calls the add function. The values 10 and 20 are passed as arguments. The function executes and returns the sum. The returned value is stored in result and displayed.\n\nFunction Call Without Arguments:\nExample:\n#include <stdio.h>\n\nvoid display() {\n    printf(\"Welcome\");\n}\n\nint main() {\n    display();\n\n    return 0;\n}\n\nOutput:\nWelcome\n\nFunction Call With Return Value:\nExample:\nint square(int n) {\n    return n * n;\n}\n\nint result = square(5);\n\nNested Function Call:\nA function call inside another function call.\n\nExample:\nprintf(\"%d\", square(add(2,3)));\n\nExecution Flow:\n1. main() starts execution.\n2. Function call occurs.\n3. Control transfers to called function.\n4. Function executes.\n5. Control returns to main().\n\nCall Stack Concept:\nFunction calls are managed using stack memory.\n\nEach function call creates:\n- Local variables\n- Parameter storage\n- Return address\n\nAdvantages of Function Calls:\n- Improves code reuse.\n- Simplifies large programs.\n- Enhances readability.\n- Supports modular design.\n\nDisadvantages:\n- Excessive calls increase overhead.\n- Incorrect arguments may produce errors.\n\nImportant points: Function execution begins only after a function call. Actual arguments and formal parameters must match in type and number. Control returns after function completion.\n\nCommon mistakes: Students often pass incorrect number of arguments. Another common mistake is ignoring returned values.\n\nApplications:\n- Mathematical computations.\n- Menu-driven applications.\n- Banking software.\n- Data processing.\n- Scientific calculations.\n\nReal-World Usage:\n- Operating systems.\n- Enterprise applications.\n- Game engines.\n- Embedded systems.\n\nPossible 2-mark questions: What is a function call? Define actual parameters.\n\nPossible 8-mark questions: Explain function calls with examples. Differentiate actual and formal parameters.\n\nPossible 16-mark questions: Explain function calls in C language with syntax, execution flow, parameter passing, examples, advantages, disadvantages, and applications."
+}
+{
+  "chunk_id": "UNIT5_C_006",
+  "course_code": "22IST13",
+  "course_name": "PROBLEM SOLVING AND PROGRAMMING",
+  "topic": "Return Statement",
+  "subtopic": "Returning Values, Function Termination and Control Transfer",
+  "unit_no": 5,
+  "concept_type": "explanation_with_programs",
+  "difficulty_level": "basic",
+  "keywords": [
+    "return statement",
+    "function return value",
+    "function termination",
+    "control transfer",
+    "void functions",
+    "return type",
+    "function execution",
+    "C programming",
+    "modular programming",
+    "function control"
+  ],
+  "content": "The return statement in C programming is used to terminate the execution of a function and transfer control back to the calling function. It can also return a value from the function to the caller.\n\nThe return statement is one of the most important parts of function execution because it determines how the function communicates results to other parts of the program.\n\nSyntax of Return Statement:\nreturn expression;\n\nExample:\nreturn a + b;\n\nHere:\n- return is the keyword.\n- a + b is the value returned to the calling function.\n\nPurpose of Return Statement:\n1. Terminates function execution.\n2. Transfers control back to caller.\n3. Sends computed value to calling function.\n4. Supports modular programming.\n\nWorking of Return Statement:\n1. Function executes statements.\n2. return statement is encountered.\n3. Function execution stops immediately.\n4. Control transfers back to calling function.\n5. Returned value is stored or used.\n\nExample Program:\n#include <stdio.h>\n\nint add(int a, int b) {\n    return a + b;\n}\n\nint main() {\n    int result;\n\n    result = add(10, 20);\n\n    printf(\"Sum = %d\", result);\n\n    return 0;\n}\n\nOutput:\nSum = 30\n\nLine-by-line explanation: int add(int a, int b) defines a function. return a + b returns the sum to main(). In main(), the returned value is stored in result and displayed.\n\nFunction Without Return Value:\nFunctions that do not return values use void return type.\n\nExample:\n#include <stdio.h>\n\nvoid display() {\n    printf(\"Welcome\\n\");\n    return;\n}\n\nint main() {\n    display();\n\n    return 0;\n}\n\nOutput:\nWelcome\n\nIn void functions:\n- return statement is optional.\n- No value is returned.\n\nExample:\nreturn;\n\nMultiple Return Statements:\nA function may contain multiple return statements.\n\nExample Program:\n#include <stdio.h>\n\nint maximum(int a, int b) {\n    if(a > b)\n        return a;\n    else\n        return b;\n}\n\nint main() {\n    int max;\n\n    max = maximum(10, 20);\n\n    printf(\"Maximum = %d\", max);\n\n    return 0;\n}\n\nOutput:\nMaximum = 20\n\nImportance of Return Type:\nThe returned value type must match the function return type.\n\nExample:\nfloat average() {\n    return 25.5;\n}\n\nIncorrect Return Example:\nint test() {\n    return 5.5;\n}\n\nThis may produce warnings because float value is returned from an int function.\n\nExecution Flow:\n1. Function call occurs.\n2. Function body executes.\n3. return statement executes.\n4. Control returns to caller.\n\nAdvantages of Return Statement:\n- Enables communication between functions.\n- Simplifies modular programming.\n- Supports reusable logic.\n- Improves program structure.\n\nDisadvantages:\n- Incorrect return types produce errors.\n- Missing return statements may cause undefined behavior.\n\nImportant points: return statement terminates the function immediately. Returned value type must match function return type. void functions return no value.\n\nCommon mistakes: Students often forget return statements in non-void functions. Another common mistake is returning incorrect data types.\n\nDifference Between return and break:\nreturn:\n- Terminates the function.\n- Transfers control to calling function.\n\nbreak:\n- Terminates loops or switch statements.\n- Does not exit the function completely.\n\nApplications:\n- Mathematical calculations.\n- Search algorithms.\n- Data processing.\n- Scientific computations.\n- Banking applications.\n\nReal-World Usage:\n- Operating systems.\n- Enterprise software.\n- Embedded systems.\n- Compiler development.\n\nPossible 2-mark questions: What is a return statement? What is the purpose of return statement?\n\nPossible 8-mark questions: Explain return statement with examples. Differentiate return and break.\n\nPossible 16-mark questions: Explain return statement in C language with syntax, execution flow, examples, advantages, disadvantages, and applications."
+}
+{
+  "chunk_id": "UNIT5_C_007",
+  "course_code": "22IST13",
+  "course_name": "PROBLEM SOLVING AND PROGRAMMING",
+  "topic": "Passing Parameters to Functions",
+  "subtopic": "Function Arguments, Call by Value, Parameter Passing Mechanism and Data Transfer",
+  "unit_no": 5,
+  "concept_type": "explanation_with_programs",
+  "difficulty_level": "intermediate",
+  "keywords": [
+    "passing parameters",
+    "function arguments",
+    "call by value",
+    "actual parameters",
+    "formal parameters",
+    "parameter passing",
+    "data transfer",
+    "function communication",
+    "C programming",
+    "modular programming"
+  ],
+  "content": "Passing parameters to functions is the process of sending data from a calling function to a called function. Parameters allow functions to operate on different values without rewriting the function code.\n\nIn C programming, parameter passing enables communication between functions and supports modular programming.\n\nTypes of Parameters:\n1. Actual Parameters or Arguments\n2. Formal Parameters\n\n1. Actual Parameters:\nActual parameters are the values passed during the function call.\n\nExample:\nadd(10, 20);\n\nHere:\n- 10 and 20 are actual parameters.\n\n2. Formal Parameters:\nFormal parameters are variables declared in the function definition that receive values from actual parameters.\n\nExample:\nint add(int a, int b)\n\nHere:\n- a and b are formal parameters.\n\nSyntax of Parameter Passing:\nfunction_name(arguments);\n\nExample:\nresult = add(10, 20);\n\nWorking of Parameter Passing:\n1. Function call occurs.\n2. Actual parameter values are copied.\n3. Values are assigned to formal parameters.\n4. Function executes using formal parameters.\n5. Control returns to calling function.\n\nCall by Value in C:\nC language uses call by value parameter passing by default.\n\nIn call by value:\n- Copies of actual parameter values are passed.\n- Changes inside the function do not affect original variables.\n\nExample Program:\n#include <stdio.h>\n\nint add(int a, int b) {\n    return a + b;\n}\n\nint main() {\n    int result;\n\n    result = add(10, 20);\n\n    printf(\"Sum = %d\", result);\n\n    return 0;\n}\n\nOutput:\nSum = 30\n\nLine-by-line explanation: add(10, 20) passes two values to the function. a receives 10 and b receives 20. The function calculates the sum and returns it.\n\nExample Demonstrating Call by Value:\n#include <stdio.h>\n\nvoid change(int x) {\n    x = 100;\n    printf(\"Inside Function = %d\\n\", x);\n}\n\nint main() {\n    int num = 50;\n\n    change(num);\n\n    printf(\"Outside Function = %d\", num);\n\n    return 0;\n}\n\nOutput:\nInside Function = 100\nOutside Function = 50\n\nExplanation:\n- num is passed by value.\n- x receives a copy of num.\n- Changes to x do not affect num.\n\nAdvantages of Parameter Passing:\n- Supports reusable functions.\n- Simplifies modular programming.\n- Enables dynamic data processing.\n- Improves flexibility.\n\nDisadvantages:\n- Excessive parameters reduce readability.\n- Copying large data increases overhead.\n\nTypes of Functions Based on Parameters and Return Values:\n1. No arguments and no return value\n2. Arguments and no return value\n3. No arguments and return value\n4. Arguments and return value\n\nExample:\n1. void display();\n2. void show(int a);\n3. int getNumber();\n4. int add(int a, int b);\n\nImportant points: C uses call by value by default. Actual arguments and formal parameters must match in number and type. Formal parameters are local to the function.\n\nCommon mistakes: Students often expect original variables to change in call by value. Another common mistake is passing incorrect number of arguments.\n\nDifference Between Actual and Formal Parameters:\nActual Parameters:\n- Used in function call.\n- Pass values to function.\n\nFormal Parameters:\n- Used in function definition.\n- Receive values from actual parameters.\n\nApplications:\n- Mathematical computations.\n- Banking software.\n- Data processing systems.\n- Scientific calculations.\n- Menu-driven programs.\n\nReal-World Usage:\n- Enterprise software.\n- Operating systems.\n- Embedded systems.\n- Simulation programs.\n\nPossible 2-mark questions: What are actual parameters? Define formal parameters. What is call by value?\n\nPossible 8-mark questions: Explain parameter passing with examples. Write a C program demonstrating call by value.\n\nPossible 16-mark questions: Explain passing parameters to functions in C language with syntax, working, call by value, examples, advantages, disadvantages, and applications."
+}
+{
+  "chunk_id": "UNIT5_C_008",
+  "course_code": "22IST13",
+  "course_name": "PROBLEM SOLVING AND PROGRAMMING",
+  "topic": "Scope of Variables",
+  "subtopic": "Local Variables, Global Variables, Visibility and Lifetime of Variables",
+  "unit_no": 5,
+  "concept_type": "explanation_with_programs",
+  "difficulty_level": "intermediate",
+  "keywords": [
+    "scope of variables",
+    "local variables",
+    "global variables",
+    "variable visibility",
+    "variable lifetime",
+    "scope rules",
+    "function variables",
+    "C programming",
+    "block scope",
+    "global scope"
+  ],
+  "content": "The scope of a variable refers to the region or part of a program where the variable can be accessed or used. Scope determines the visibility and accessibility of variables within functions, blocks, or the entire program.\n\nUnderstanding variable scope is important because it helps manage memory, avoid naming conflicts, and improve program organization.\n\nTypes of Variable Scope in C:\n1. Local Variables\n2. Global Variables\n\n1. Local Variables:\nVariables declared inside a function or block are called local variables.\n\nCharacteristics of Local Variables:\n- Accessible only within the function or block.\n- Created when the function starts execution.\n- Destroyed when the function ends.\n- Cannot be accessed outside the function.\n\nExample Program:\n#include <stdio.h>\n\nvoid display() {\n    int x = 10;\n\n    printf(\"Inside Function = %d\\n\", x);\n}\n\nint main() {\n    display();\n\n    return 0;\n}\n\nOutput:\nInside Function = 10\n\nExplanation:\n- x is a local variable.\n- x exists only inside display().\n\nBlock Scope:\nLocal variables can also exist inside blocks.\n\nExample:\n#include <stdio.h>\n\nint main() {\n\n    if(1) {\n        int a = 5;\n        printf(\"%d\", a);\n    }\n\n    return 0;\n}\n\nHere:\n- a is accessible only inside the if block.\n\n2. Global Variables:\nVariables declared outside all functions are called global variables.\n\nCharacteristics of Global Variables:\n- Accessible throughout the program.\n- Exist during the entire program execution.\n- Can be used by multiple functions.\n\nExample Program:\n#include <stdio.h>\n\nint x = 100;\n\nvoid display() {\n    printf(\"Inside Function = %d\\n\", x);\n}\n\nint main() {\n    printf(\"Inside main = %d\\n\", x);\n\n    display();\n\n    return 0;\n}\n\nOutput:\nInside main = 100\nInside Function = 100\n\nExplanation:\n- x is declared outside all functions.\n- x is accessible in both main() and display().\n\nDifference Between Local and Global Variables:\n\nLocal Variables:\n- Declared inside functions.\n- Accessible only within the function.\n- Lifetime is temporary.\n\nGlobal Variables:\n- Declared outside functions.\n- Accessible throughout the program.\n- Lifetime is entire program execution.\n\nVariable Lifetime:\nLifetime refers to the duration for which a variable exists in memory.\n\nLocal Variable Lifetime:\n- Starts when function begins.\n- Ends when function exits.\n\nGlobal Variable Lifetime:\n- Starts when program begins.\n- Ends when program terminates.\n\nVariable Visibility:\nVisibility refers to where variables can be accessed.\n\nLocal Variable Visibility:\n- Limited to block or function.\n\nGlobal Variable Visibility:\n- Entire program.\n\nVariable Shadowing:\nA local variable can hide a global variable with the same name.\n\nExample Program:\n#include <stdio.h>\n\nint x = 50;\n\nint main() {\n    int x = 100;\n\n    printf(\"x = %d\", x);\n\n    return 0;\n}\n\nOutput:\nx = 100\n\nExplanation:\n- Local x hides global x.\n\nAdvantages of Proper Variable Scope:\n- Improves program organization.\n- Reduces naming conflicts.\n- Enhances security.\n- Simplifies debugging.\n\nDisadvantages of Excessive Global Variables:\n- Difficult debugging.\n- Increased dependency.\n- Reduced modularity.\n\nImportant points: Local variables are created inside functions. Global variables are declared outside functions. Scope controls accessibility of variables.\n\nCommon mistakes: Students often try to access local variables outside their functions. Another common mistake is confusion between scope and lifetime.\n\nApplications:\n- Modular programming.\n- Data sharing across functions.\n- Scientific applications.\n- Banking software.\n- Operating systems.\n\nReal-World Usage:\n- Enterprise applications.\n- Game development.\n- Embedded systems.\n- Simulation software.\n\nPossible 2-mark questions: What is variable scope? Define local variable. Define global variable.\n\nPossible 8-mark questions: Explain scope of variables with examples. Differentiate local and global variables.\n\nPossible 16-mark questions: Explain scope of variables in C language with local variables, global variables, visibility, lifetime, examples, advantages, disadvantages, and applications."
+}
+{
+  "chunk_id": "UNIT5_C_009",
+  "course_code": "22IST13",
+  "course_name": "PROBLEM SOLVING AND PROGRAMMING",
+  "topic": "Storage Classes",
+  "subtopic": "auto, register, static and extern Storage Classes with Scope and Lifetime",
+  "unit_no": 5,
+  "concept_type": "explanation_with_programs",
+  "difficulty_level": "intermediate",
+  "keywords": [
+    "storage classes",
+    "auto storage class",
+    "register storage class",
+    "static storage class",
+    "extern storage class",
+    "scope",
+    "lifetime",
+    "memory allocation",
+    "C programming",
+    "variable storage"
+  ],
+  "content": "Storage classes in C programming define the scope, lifetime, visibility, and storage location of variables and functions. They determine how variables are stored in memory and how they can be accessed within a program.\n\nStorage classes help manage memory efficiently and control variable accessibility.\n\nTypes of Storage Classes in C:\n1. auto\n2. register\n3. static\n4. extern\n\n1. auto Storage Class:\nThe auto storage class is the default storage class for local variables.\n\nCharacteristics:\n- Declared inside functions.\n- Scope is local to the block.\n- Lifetime exists during function execution.\n- Stored in main memory.\n\nSyntax:\nauto int x;\n\nExample Program:\n#include <stdio.h>\n\nint main() {\n    auto int x = 10;\n\n    printf(\"x = %d\", x);\n\n    return 0;\n}\n\nOutput:\nx = 10\n\nImportant point:\nEven if auto keyword is omitted, local variables are automatically treated as auto variables.\n\n2. register Storage Class:\nThe register storage class requests the compiler to store variables in CPU registers instead of main memory for faster access.\n\nCharacteristics:\n- Faster access.\n- Used for frequently accessed variables.\n- Scope is local.\n- Lifetime exists during function execution.\n\nSyntax:\nregister int counter;\n\nExample Program:\n#include <stdio.h>\n\nint main() {\n    register int i;\n\n    for(i = 1; i <= 5; i++) {\n        printf(\"%d\\n\", i);\n    }\n\n    return 0;\n}\n\nOutput:\n1\n2\n3\n4\n5\n\nLimitations of register Variables:\n- Memory address cannot be accessed using & operator.\n- Compiler may ignore register request.\n\n3. static Storage Class:\nStatic variables preserve their values between function calls.\n\nCharacteristics:\n- Initialized only once.\n- Value persists throughout program execution.\n- Scope may be local or global.\n- Lifetime is entire program execution.\n\nSyntax:\nstatic int count = 0;\n\nExample Program:\n#include <stdio.h>\n\nvoid display() {\n    static int count = 0;\n\n    count++;\n\n    printf(\"Count = %d\\n\", count);\n}\n\nint main() {\n    display();\n    display();\n    display();\n\n    return 0;\n}\n\nOutput:\nCount = 1\nCount = 2\nCount = 3\n\nExplanation:\n- count is initialized only once.\n- Its value is retained between function calls.\n\n4. extern Storage Class:\nextern is used to declare global variables that are defined elsewhere.\n\nCharacteristics:\n- Refers to external global variables.\n- Supports sharing variables across multiple files.\n- Lifetime exists throughout program execution.\n\nSyntax:\nextern int x;\n\nExample Program:\n#include <stdio.h>\n\nint x = 100;\n\nvoid display() {\n    extern int x;\n\n    printf(\"x = %d\\n\", x);\n}\n\nint main() {\n    display();\n\n    return 0;\n}\n\nOutput:\nx = 100\n\nComparison of Storage Classes:\n\nauto:\n- Scope: Local\n- Lifetime: During function execution\n- Default value: Garbage value\n\nregister:\n- Scope: Local\n- Lifetime: During function execution\n- Stored in CPU register\n\nstatic:\n- Scope: Local or Global\n- Lifetime: Entire program\n- Default value: 0\n\nextern:\n- Scope: Global\n- Lifetime: Entire program\n- Used for external linkage\n\nAdvantages of Storage Classes:\n- Efficient memory management.\n- Better control over variable scope.\n- Improved execution speed.\n- Supports modular programming.\n\nDisadvantages:\n- Incorrect usage creates logical errors.\n- Excessive global variables reduce maintainability.\n\nImportant points: auto is default for local variables. static preserves values between calls. register improves access speed. extern references external variables.\n\nCommon mistakes: Students often confuse static and extern variables. Another common mistake is attempting to access addresses of register variables.\n\nApplications:\n- Operating systems.\n- Embedded systems.\n- Compiler design.\n- Scientific computing.\n- Real-time systems.\n\nReal-World Usage:\n- Banking applications.\n- Device drivers.\n- System utilities.\n- Enterprise software.\n\nPossible 2-mark questions: What are storage classes? Define static variable. What is extern keyword?\n\nPossible 8-mark questions: Explain storage classes in C with examples. Differentiate auto and static variables.\n\nPossible 16-mark questions: Explain storage classes in C language with types, scope, lifetime, examples, advantages, disadvantages, and applications."
+}
+{
+  "chunk_id": "UNIT5_C_010",
+  "course_code": "22IST13",
+  "course_name": "PROBLEM SOLVING AND PROGRAMMING",
+  "topic": "Recursive Functions",
+  "subtopic": "Recursion Concept, Recursive Calls, Base Condition and Function Execution",
+  "unit_no": 5,
+  "concept_type": "explanation_with_programs",
+  "difficulty_level": "intermediate",
+  "keywords": [
+    "recursive functions",
+    "recursion",
+    "recursive calls",
+    "base condition",
+    "stack memory",
+    "function recursion",
+    "factorial recursion",
+    "function execution",
+    "C programming",
+    "recursive algorithms"
+  ],
+  "content": "A recursive function is a function that calls itself either directly or indirectly in order to solve a problem. Recursion is a programming technique where a large problem is divided into smaller subproblems of the same type.\n\nRecursive functions are widely used in mathematics, tree processing, searching algorithms, sorting algorithms, and compiler design.\n\nA recursive function must contain:\n1. Recursive Call\n2. Base Condition\n\n1. Recursive Call:\nThe function calls itself.\n\n2. Base Condition:\nA stopping condition that terminates recursion.\n\nWithout a base condition, recursion continues infinitely and causes stack overflow.\n\nGeneral Syntax of Recursive Function:\nreturn_type function_name(parameters) {\n\n    if(base_condition)\n        return value;\n\n    return function_name(smaller_problem);\n}\n\nWorking of Recursion:\n1. Function calls itself repeatedly.\n2. Each call creates a new stack frame.\n3. Base condition stops recursion.\n4. Control returns step by step.\n\nExample: Factorial Using Recursion\nMathematical Formula:\n:contentReference[oaicite:0]{index=0}\n\nBase Condition:\n0! = 1\n\nExample Program:\n#include <stdio.h>\n\nint factorial(int n) {\n\n    if(n == 0)\n        return 1;\n\n    return n * factorial(n - 1);\n}\n\nint main() {\n    int result;\n\n    result = factorial(5);\n\n    printf(\"Factorial = %d\", result);\n\n    return 0;\n}\n\nOutput:\nFactorial = 120\n\nStep-by-step execution:\nfactorial(5)\n= 5 * factorial(4)\n= 5 * 4 * factorial(3)\n= 5 * 4 * 3 * factorial(2)\n= 5 * 4 * 3 * 2 * factorial(1)\n= 5 * 4 * 3 * 2 * 1 * factorial(0)\n= 5 * 4 * 3 * 2 * 1 * 1\n= 120\n\nLine-by-line explanation: if(n == 0) is the base condition. return 1 terminates recursion. factorial(n - 1) is the recursive call. Each call reduces the problem size.\n\nExample: Fibonacci Series Using Recursion\nMathematical Formula:\n:contentReference[oaicite:1]{index=1}\n\nExample Program:\n#include <stdio.h>\n\nint fibonacci(int n) {\n\n    if(n == 0)\n        return 0;\n\n    if(n == 1)\n        return 1;\n\n    return fibonacci(n - 1) + fibonacci(n - 2);\n}\n\nint main() {\n    int i;\n\n    for(i = 0; i < 6; i++) {\n        printf(\"%d \", fibonacci(i));\n    }\n\n    return 0;\n}\n\nOutput:\n0 1 1 2 3 5\n\nAdvantages of Recursive Functions:\n- Simplifies complex problems.\n- Reduces code size.\n- Suitable for tree and graph problems.\n- Improves problem-solving clarity.\n\nDisadvantages:\n- Higher memory usage.\n- Slower execution compared to iteration.\n- Risk of stack overflow.\n\nStack Memory in Recursion:\nEach recursive call creates a separate memory block in stack memory.\n\nWhen recursion ends:\n- Stack frames are removed in reverse order.\n\nImportant points: Every recursive function must have a base condition. Recursive calls must progress toward the base condition. Recursion uses stack memory.\n\nCommon mistakes: Students often forget base conditions. Another common mistake is creating infinite recursion.\n\nApplications:\n- Factorial computation.\n- Fibonacci series.\n- Tree traversal.\n- Tower of Hanoi.\n- Searching algorithms.\n- Compiler design.\n\nReal-World Usage:\n- Artificial intelligence.\n- File systems.\n- Operating systems.\n- Parsing algorithms.\n\nPossible 2-mark questions: What is recursion? What is a recursive function? Define base condition.\n\nPossible 8-mark questions: Explain recursive functions with examples. Write a recursive program for factorial.\n\nPossible 16-mark questions: Explain recursive functions in C language with working, base condition, stack memory, programs, advantages, disadvantages, and applications."
+}
+{
+  "chunk_id": "UNIT5_C_011",
+  "course_code": "22IST13",
+  "course_name": "PROBLEM SOLVING AND PROGRAMMING",
+  "topic": "Types of Recursion",
+  "subtopic": "Direct, Indirect, Tail and Non-Tail Recursion",
+  "unit_no": 5,
+  "concept_type": "theory_with_programs",
+  "difficulty_level": "intermediate",
+  "keywords": [
+    "types of recursion",
+    "direct recursion",
+    "indirect recursion",
+    "tail recursion",
+    "non-tail recursion",
+    "recursive functions",
+    "function calls",
+    "stack memory",
+    "C programming",
+    "recursive algorithms"
+  ],
+  "content": "Recursion can be classified into different types based on how recursive calls are made within functions. Understanding the types of recursion helps programmers design efficient recursive algorithms and improve program execution.\n\nMajor Types of Recursion:\n1. Direct Recursion\n2. Indirect Recursion\n3. Tail Recursion\n4. Non-Tail Recursion\n\n1. Direct Recursion:\nA function is said to use direct recursion when it directly calls itself.\n\nSyntax:\nfunction() {\n    function();\n}\n\nExample Program:\n#include <stdio.h>\n\nvoid display(int n) {\n\n    if(n == 0)\n        return;\n\n    printf(\"%d\\n\", n);\n\n    display(n - 1);\n}\n\nint main() {\n    display(5);\n\n    return 0;\n}\n\nOutput:\n5\n4\n3\n2\n1\n\nExplanation:\n- display() directly calls itself.\n- n decreases in every call.\n- Base condition stops recursion.\n\n2. Indirect Recursion:\nIndirect recursion occurs when one function calls another function, and the second function calls the first function again.\n\nExample:\nfunctionA() → functionB()\nfunctionB() → functionA()\n\nExample Program:\n#include <stdio.h>\n\nvoid odd(int n);\n\nvoid even(int n) {\n\n    if(n == 0)\n        return;\n\n    printf(\"Even Function: %d\\n\", n);\n\n    odd(n - 1);\n}\n\nvoid odd(int n) {\n\n    if(n == 0)\n        return;\n\n    printf(\"Odd Function: %d\\n\", n);\n\n    even(n - 1);\n}\n\nint main() {\n    even(5);\n\n    return 0;\n}\n\nOutput:\nEven Function: 5\nOdd Function: 4\nEven Function: 3\nOdd Function: 2\nEven Function: 1\n\nExplanation:\n- even() calls odd().\n- odd() calls even().\n- This creates indirect recursion.\n\n3. Tail Recursion:\nA recursive function is called tail recursive if the recursive call is the last statement executed in the function.\n\nCharacteristics:\n- No statements after recursive call.\n- More memory efficient.\n- Easier optimization.\n\nExample Program:\n#include <stdio.h>\n\nvoid printNumbers(int n) {\n\n    if(n == 0)\n        return;\n\n    printf(\"%d\\n\", n);\n\n    printNumbers(n - 1);\n}\n\nint main() {\n    printNumbers(5);\n\n    return 0;\n}\n\nOutput:\n5\n4\n3\n2\n1\n\nExplanation:\n- printNumbers(n - 1) is the final operation.\n- No additional processing occurs afterward.\n\n4. Non-Tail Recursion:\nA recursive function is called non-tail recursive if additional operations are performed after the recursive call.\n\nExample Program:\n#include <stdio.h>\n\nvoid printNumbers(int n) {\n\n    if(n == 0)\n        return;\n\n    printNumbers(n - 1);\n\n    printf(\"%d\\n\", n);\n}\n\nint main() {\n    printNumbers(5);\n\n    return 0;\n}\n\nOutput:\n1\n2\n3\n4\n5\n\nExplanation:\n- printf() executes after recursive call.\n- Therefore, it is non-tail recursion.\n\nComparison of Recursion Types:\n\nDirect Recursion:\n- Function calls itself directly.\n\nIndirect Recursion:\n- Functions call each other recursively.\n\nTail Recursion:\n- Recursive call is last statement.\n\nNon-Tail Recursion:\n- Additional processing after recursive call.\n\nAdvantages of Recursion:\n- Simplifies complex problems.\n- Reduces code length.\n- Useful for mathematical computations.\n- Suitable for tree and graph algorithms.\n\nDisadvantages:\n- Increased memory usage.\n- Slower execution.\n- Stack overflow risk.\n\nImportant points: Every recursive function requires a base condition. Tail recursion is more memory efficient than non-tail recursion. Indirect recursion involves multiple functions.\n\nCommon mistakes: Students often confuse direct and indirect recursion. Another common mistake is missing base conditions.\n\nApplications:\n- Tree traversal.\n- Compiler design.\n- Sorting algorithms.\n- Graph algorithms.\n- Mathematical computations.\n\nReal-World Usage:\n- Artificial intelligence.\n- Operating systems.\n- Parsing systems.\n- Simulation software.\n\nPossible 2-mark questions: What is direct recursion? Define tail recursion.\n\nPossible 8-mark questions: Explain types of recursion with examples. Differentiate tail and non-tail recursion.\n\nPossible 16-mark questions: Explain types of recursion in C language with definitions, programs, advantages, disadvantages, and applications."
+}
+{
+  "chunk_id": "UNIT5_C_012",
+  "course_code": "22IST13",
+  "course_name": "PROBLEM SOLVING AND PROGRAMMING",
+  "topic": "Passing One-dimensional Arrays to Functions",
+  "subtopic": "Array Parameter Passing, Array Processing and Function Communication",
+  "unit_no": 5,
+  "concept_type": "explanation_with_programs",
+  "difficulty_level": "intermediate",
+  "keywords": [
+    "passing arrays to functions",
+    "one dimensional arrays",
+    "array parameters",
+    "array processing",
+    "function arguments",
+    "array communication",
+    "call by reference behavior",
+    "C programming",
+    "array traversal",
+    "function arrays"
+  ],
+  "content": "Passing one-dimensional arrays to functions means sending an entire array to a function so that the function can process multiple elements efficiently. Instead of passing individual variables separately, arrays allow bulk data processing through functions.\n\nArrays are passed to functions mainly for:\n- Searching\n- Sorting\n- Summation\n- Statistical calculations\n- Data processing\n\nSyntax for Passing One-Dimensional Array:\nreturn_type function_name(data_type array_name[], int size)\n\nExample:\nvoid display(int arr[], int n)\n\nAlternative Syntax:\nvoid display(int arr[5], int n)\n\nBoth declarations are valid.\n\nWorking of Array Passing:\n1. Array is declared in main().\n2. Array name is passed to function.\n3. Function receives base address of array.\n4. Function processes array elements.\n\nImportant point:\nWhen arrays are passed to functions in C, the base address of the array is passed. Therefore, modifications inside the function affect the original array.\n\nExample Program for Displaying Array Elements:\n#include <stdio.h>\n\nvoid display(int arr[], int n) {\n    int i;\n\n    for(i = 0; i < n; i++) {\n        printf(\"%d\\n\", arr[i]);\n    }\n}\n\nint main() {\n    int numbers[5] = {10, 20, 30, 40, 50};\n\n    display(numbers, 5);\n\n    return 0;\n}\n\nOutput:\n10\n20\n30\n40\n50\n\nLine-by-line explanation: display(int arr[], int n) receives the array and its size. arr[] stores the base address of the original array. The loop traverses all elements and displays them.\n\nExample Program for Finding Sum of Array Elements:\n#include <stdio.h>\n\nint sumArray(int arr[], int n) {\n    int i, sum = 0;\n\n    for(i = 0; i < n; i++) {\n        sum += arr[i];\n    }\n\n    return sum;\n}\n\nint main() {\n    int numbers[5] = {10, 20, 30, 40, 50};\n    int result;\n\n    result = sumArray(numbers, 5);\n\n    printf(\"Sum = %d\", result);\n\n    return 0;\n}\n\nOutput:\nSum = 150\n\nExplanation:\n- numbers array is passed to sumArray().\n- Function processes all elements.\n- Sum is returned to main().\n\nModifying Array Elements Inside Function:\nExample Program:\n#include <stdio.h>\n\nvoid modify(int arr[], int n) {\n    int i;\n\n    for(i = 0; i < n; i++) {\n        arr[i] = arr[i] * 2;\n    }\n}\n\nint main() {\n    int numbers[3] = {1, 2, 3};\n    int i;\n\n    modify(numbers, 3);\n\n    for(i = 0; i < 3; i++) {\n        printf(\"%d\\n\", numbers[i]);\n    }\n\n    return 0;\n}\n\nOutput:\n2\n4\n6\n\nExplanation:\n- Original array values are modified.\n- Arrays behave similarly to call by reference.\n\nAdvantages of Passing Arrays to Functions:\n- Efficient processing of large data.\n- Reduces code duplication.\n- Simplifies modular programming.\n- Supports reusable functions.\n\nDisadvantages:\n- Incorrect array size handling may cause errors.\n- Functions may accidentally modify original arrays.\n\nImportant points: Array name represents base address. Array size should usually be passed separately. Changes inside the function affect original arrays.\n\nCommon mistakes: Students often forget to pass array size. Another common mistake is assuming arrays are copied completely.\n\nApplications:\n- Sorting algorithms.\n- Searching algorithms.\n- Statistical calculations.\n- Matrix operations.\n- Data analysis.\n\nReal-World Usage:\n- Banking software.\n- Scientific computing.\n- Artificial intelligence.\n- Database systems.\n\nPossible 2-mark questions: How are arrays passed to functions? What happens when arrays are modified inside functions?\n\nPossible 8-mark questions: Explain passing one-dimensional arrays to functions with examples. Write a program to find array sum using functions.\n\nPossible 16-mark questions: Explain passing one-dimensional arrays to functions in C language with syntax, working, examples, advantages, disadvantages, and applications."
+}
+{
+  "chunk_id": "UNIT5_C_013",
+  "course_code": "22IST13",
+  "course_name": "PROBLEM SOLVING AND PROGRAMMING",
+  "topic": "Passing Two-dimensional Arrays to Functions",
+  "subtopic": "Matrix Parameter Passing, Nested Loops and Processing Two-Dimensional Arrays",
+  "unit_no": 5,
+  "concept_type": "explanation_with_programs",
+  "difficulty_level": "intermediate",
+  "keywords": [
+    "passing two dimensional arrays",
+    "matrix functions",
+    "2D arrays",
+    "matrix processing",
+    "nested loops",
+    "array parameters",
+    "matrix operations",
+    "function communication",
+    "C programming",
+    "multidimensional arrays"
+  ],
+  "content": "Passing two-dimensional arrays to functions means sending matrices or tabular data structures to functions for processing. Two-dimensional arrays are commonly used in matrix operations, scientific calculations, image processing, and data analysis.\n\nFunctions that process two-dimensional arrays simplify modular programming and improve code reusability.\n\nSyntax for Passing Two-Dimensional Arrays:\nreturn_type function_name(data_type array_name[row][column], int row_size, int column_size)\n\nExample:\nvoid display(int arr[2][3], int rows, int cols)\n\nImportant point:\nWhile passing two-dimensional arrays to functions, the column size must be specified.\n\nExample:\nvoid display(int arr[][3], int rows)\n\nHere:\n- Number of columns is mandatory.\n- Number of rows may be omitted.\n\nWhy Column Size is Necessary:\nThe compiler needs column size information to calculate memory addresses of elements.\n\nFormula for accessing matrix element:\n:contentReference[oaicite:0]{index=0}\n\nWorking of Passing Two-Dimensional Arrays:\n1. Matrix is declared in main().\n2. Matrix name is passed to function.\n3. Function receives base address.\n4. Nested loops process rows and columns.\n\nExample Program for Displaying Matrix:\n#include <stdio.h>\n\nvoid display(int arr[][3], int rows) {\n    int i, j;\n\n    for(i = 0; i < rows; i++) {\n        for(j = 0; j < 3; j++) {\n            printf(\"%d \", arr[i][j]);\n        }\n        printf(\"\\n\");\n    }\n}\n\nint main() {\n    int matrix[2][3] = {\n        {1, 2, 3},\n        {4, 5, 6}\n    };\n\n    display(matrix, 2);\n\n    return 0;\n}\n\nOutput:\n1 2 3\n4 5 6\n\nLine-by-line explanation: display(int arr[][3], int rows) receives the matrix. arr[][3] specifies column size. Nested loops traverse rows and columns. arr[i][j] accesses matrix elements.\n\nExample Program for Matrix Sum:\n#include <stdio.h>\n\nint sumMatrix(int arr[][2], int rows) {\n    int i, j, sum = 0;\n\n    for(i = 0; i < rows; i++) {\n        for(j = 0; j < 2; j++) {\n            sum += arr[i][j];\n        }\n    }\n\n    return sum;\n}\n\nint main() {\n    int matrix[2][2] = {\n        {1, 2},\n        {3, 4}\n    };\n\n    int result;\n\n    result = sumMatrix(matrix, 2);\n\n    printf(\"Sum = %d\", result);\n\n    return 0;\n}\n\nOutput:\nSum = 10\n\nExplanation:\n- Matrix elements are processed using nested loops.\n- Sum is returned to main().\n\nModifying Matrix Elements Inside Function:\nExample Program:\n#include <stdio.h>\n\nvoid modify(int arr[][2], int rows) {\n    int i, j;\n\n    for(i = 0; i < rows; i++) {\n        for(j = 0; j < 2; j++) {\n            arr[i][j] *= 2;\n        }\n    }\n}\n\nint main() {\n    int matrix[2][2] = {\n        {1, 2},\n        {3, 4}\n    };\n\n    int i, j;\n\n    modify(matrix, 2);\n\n    for(i = 0; i < 2; i++) {\n        for(j = 0; j < 2; j++) {\n            printf(\"%d \", matrix[i][j]);\n        }\n        printf(\"\\n\");\n    }\n\n    return 0;\n}\n\nOutput:\n2 4\n6 8\n\nExplanation:\n- Original matrix values are modified.\n- Two-dimensional arrays behave similarly to call by reference.\n\nAdvantages of Passing Two-Dimensional Arrays:\n- Efficient matrix processing.\n- Simplifies modular programming.\n- Reduces code duplication.\n- Supports scientific computations.\n\nDisadvantages:\n- Complex syntax.\n- Incorrect dimensions cause errors.\n- Nested loops increase complexity.\n\nImportant points: Column size must be specified while passing two-dimensional arrays. Nested loops are required for processing matrices. Original matrix can be modified inside functions.\n\nCommon mistakes: Students often omit column size in function parameters. Another common mistake is incorrect loop boundaries.\n\nApplications:\n- Matrix operations.\n- Image processing.\n- Scientific simulations.\n- Data analysis.\n- Artificial intelligence.\n\nReal-World Usage:\n- Graphics systems.\n- Banking applications.\n- Weather simulations.\n- Robotics.\n\nPossible 2-mark questions: How are two-dimensional arrays passed to functions? Why must column size be specified?\n\nPossible 8-mark questions: Explain passing two-dimensional arrays to functions with examples. Write a C program to display a matrix using functions.\n\nPossible 16-mark questions: Explain passing two-dimensional arrays to functions in C language with syntax, working, examples, memory representation, advantages, disadvantages, and applications."
+}
+{
+  "chunk_id": "UNIT5_C_014",
+  "course_code": "22IST13",
+  "course_name": "PROBLEM SOLVING AND PROGRAMMING",
+  "topic": "Recursion versus Iteration",
+  "subtopic": "Comparison Between Recursive and Iterative Approaches",
+  "unit_no": 5,
+  "concept_type": "comparison_with_programs",
+  "difficulty_level": "intermediate",
+  "keywords": [
+    "recursion versus iteration",
+    "recursive approach",
+    "iterative approach",
+    "loops",
+    "recursive functions",
+    "stack memory",
+    "performance comparison",
+    "factorial program",
+    "C programming",
+    "algorithm design"
+  ],
+  "content": "Recursion and iteration are two important approaches used to repeat a set of instructions in programming. Both methods solve repetitive problems, but they differ in implementation, memory usage, execution flow, and performance.\n\nRecursion uses function calls, whereas iteration uses looping statements such as for, while, and do-while.\n\nDefinition of Recursion:\nRecursion is a process in which a function calls itself repeatedly until a base condition is reached.\n\nDefinition of Iteration:\nIteration is a process of repeatedly executing a block of statements using loops.\n\nExample Problem:\nFactorial Calculation\n\nRecursive Formula:\n:contentReference[oaicite:0]{index=0}\n\nRecursive Program for Factorial:\n#include <stdio.h>\n\nint factorial(int n) {\n\n    if(n == 0)\n        return 1;\n\n    return n * factorial(n - 1);\n}\n\nint main() {\n    printf(\"Factorial = %d\", factorial(5));\n\n    return 0;\n}\n\nOutput:\nFactorial = 120\n\nExplanation:\n- factorial() calls itself repeatedly.\n- Base condition stops recursion.\n- Stack memory stores function calls.\n\nIterative Program for Factorial:\n#include <stdio.h>\n\nint main() {\n    int i, fact = 1;\n\n    for(i = 1; i <= 5; i++) {\n        fact = fact * i;\n    }\n\n    printf(\"Factorial = %d\", fact);\n\n    return 0;\n}\n\nOutput:\nFactorial = 120\n\nExplanation:\n- for loop repeatedly executes statements.\n- No function calls are used.\n- Iteration directly updates variables.\n\nComparison Between Recursion and Iteration:\n\n1. Technique Used:\nRecursion:\n- Uses function calls.\n\nIteration:\n- Uses loops.\n\n2. Memory Usage:\nRecursion:\n- Uses stack memory for each function call.\n- Higher memory usage.\n\nIteration:\n- Uses less memory.\n- No additional stack frames.\n\n3. Execution Speed:\nRecursion:\n- Slower due to repeated function calls.\n\nIteration:\n- Faster execution.\n\n4. Code Simplicity:\nRecursion:\n- Simpler and shorter for complex problems.\n\nIteration:\n- May become lengthy for complex logic.\n\n5. Risk of Errors:\nRecursion:\n- Risk of stack overflow.\n\nIteration:\n- Lower risk of memory overflow.\n\n6. Termination Condition:\nRecursion:\n- Uses base condition.\n\nIteration:\n- Uses loop condition.\n\n7. Suitable Problems:\nRecursion:\n- Tree traversal.\n- Graph algorithms.\n- Divide-and-conquer problems.\n\nIteration:\n- Repetitive calculations.\n- Simple looping operations.\n\nExecution Flow in Recursion:\n1. Function calls itself.\n2. Stack frames are created.\n3. Base condition stops execution.\n4. Calls return in reverse order.\n\nExecution Flow in Iteration:\n1. Loop initializes.\n2. Condition is checked.\n3. Statements execute repeatedly.\n4. Loop terminates when condition fails.\n\nAdvantages of Recursion:\n- Simplifies complex problems.\n- Shorter code.\n- Better for recursive data structures.\n\nDisadvantages of Recursion:\n- Higher memory usage.\n- Slower execution.\n- Stack overflow risk.\n\nAdvantages of Iteration:\n- Faster execution.\n- Lower memory usage.\n- Better performance.\n\nDisadvantages of Iteration:\n- Complex logic may become lengthy.\n- Harder to implement some recursive problems.\n\nImportant points: Recursion uses stack memory while iteration uses loops. Every recursive function requires a base condition. Iteration is generally more efficient.\n\nCommon mistakes: Students often forget base conditions in recursion. Another common mistake is incorrect loop conditions in iteration.\n\nApplications of Recursion:\n- Tree traversal.\n- Artificial intelligence.\n- Compiler design.\n- Graph algorithms.\n\nApplications of Iteration:\n- Data processing.\n- Searching algorithms.\n- Sorting algorithms.\n- Numerical computations.\n\nReal-World Usage:\n- Operating systems.\n- Banking software.\n- Simulation systems.\n- Game engines.\n\nPossible 2-mark questions: Define recursion. Define iteration. What is the main difference between recursion and iteration?\n\nPossible 8-mark questions: Compare recursion and iteration with examples. Write recursive and iterative programs for factorial.\n\nPossible 16-mark questions: Explain recursion versus iteration in C language with comparison table, execution flow, programs, advantages, disadvantages, and applications."
+}
+
